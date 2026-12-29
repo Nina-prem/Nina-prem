@@ -4,14 +4,14 @@
   <p>Building clean, efficient web applications and always exploring new ways to solve backend logic problems.</p>
 
   <p>
-    <a href="https://nina-prem.github.io/nina-portfolio/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-c68b59?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
+    <a href="https://nina-prem.github.io/nina-portfolio/">
+      <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-c68b59?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
     </a>
-    <a href="https://www.linkedin.com/in/nina-p-676998250" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <a href="https://www.linkedin.com/in/nina-p-676998250">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:nainapremraj@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+      <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
 </div>
@@ -31,34 +31,42 @@
 
 **Languages & Web**
 <p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
 **Frameworks & Databases**
 <p>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
 **Tools**
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA" />
 </p>
 
 ---
 
 ### 📈 GitHub Activity
 
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Nina-prem&hide_border=true&background=241812&ring=c68b59&fire=c68b59&currStreakLabel=c68b59&sideLabels=ffffff&dates=c68b59&stroke=38261e" alt="Nina's GitHub Streak" />
+</div>
 
-![Nina's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nina-prem&show_icons=true&hide_border=true&bg_color=241812&title_color=c68b59&icon_color=c68b59&text_color=ffffff)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nina-prem&layout=compact&hide_border=true&bg_color=241812&title_color=c68b59&text_color=ffffff)
+<p align="center">
+  <a href="https://github.com/Nina-prem?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore%20Code-38261e?style=for-the-badge&logo=github&logoColor=c68b59" alt="Repositories" />
+  </a>
+  <a href="https://github.com/Nina-prem?tab=stars">
+    <img src="https://img.shields.io/badge/Starred-Bookmarks-38261e?style=for-the-badge&logo=star&logoColor=c68b59" alt="Starred" />
+  </a>
+</p>
