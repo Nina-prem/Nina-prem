@@ -5,9 +5,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-38261e?style=for-the-badge&logo=linkedin&logoColor=f2c69c)](https://www.linkedin.com/in/nina-p-676998250)
 [![Email](https://img.shields.io/badge/Email-Say%20Hello-241812?style=for-the-badge&logo=gmail&logoColor=c68b59)](mailto:nainapremraj@gmail.com)
 
-[![Nina Banner](./banner.png)](https://nina-prem.github.io/nina-portfolio/)
 
----
 
 ### ✨ Snapshot
 - **Experience:** 4-month PHP & Laravel Internship at **Limenzy Technology** (Cyberpark, Jan – May 2025)
