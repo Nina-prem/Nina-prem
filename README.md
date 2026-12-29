@@ -57,7 +57,8 @@
 ---
 
 ### 📈 GitHub Activity
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nina-prem&show_icons=true&hide_border=true&bg_color=241812&title_color=c68b59&icon_color=c68b59&text_color=ffffff" height="150" alt="Nina's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nina-prem&layout=compact&hide_border=true&bg_color=241812&title_color=c68b59&text_color=ffffff" height="150" alt="Top Languages" />
-</div>
+
+
+![Nina's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nina-prem&show_icons=true&hide_border=true&bg_color=241812&title_color=c68b59&icon_color=c68b59&text_color=ffffff)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nina-prem&layout=compact&hide_border=true&bg_color=241812&title_color=c68b59&text_color=ffffff)
