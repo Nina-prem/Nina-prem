@@ -21,8 +21,8 @@
 <br />
 
 ### ✨ Snapshot
-- **Experience:** 4-month PHP &amp; Laravel Internship at **Limenzy Technology** (Cyberpark, Jan – May 2025)
-- **Education:** **M.Com** &amp; **PGDCA**
+- **Experience:** 4-month PHP & Laravel Internship at **Limenzy Technology** (Cyberpark, Jan – May 2025)
+- **Education:** **M.Com** & **PGDCA**
 - **Current Focus:** Laravel architecture, REST APIs, and **Gemini AI** integrations
 - **Open To:** PHP, Laravel, and Full-Stack Developer roles
 
@@ -33,9 +33,9 @@
 | Project | Stack | What It Does |
 | :--- | :--- | :--- |
 | **Happy Wings Endeavor Airways** | `Laravel` `MySQL` `JS` | Airline management and booking workflow |
-| **Student Assistant AI** | `Laravel` `Gemini AI` `JS` | AI-assisted student Q&amp;A experience |
+| **Student Assistant AI** | `Laravel` `Gemini AI` `JS` | AI-assisted student Q&A experience |
 | **Simple ERP** | `Laravel` `MySQL` `JS` | Centralized dashboard for core operations |
-| **Laravel Visual Notes** | `Laravel` `Gemini AI` | Architecture guides &amp; study notes on LinkedIn |
+| **Laravel Visual Notes** | `Laravel` `Gemini AI` | Architecture guides & study notes on LinkedIn |
 
 <div align="center">
   <br />
