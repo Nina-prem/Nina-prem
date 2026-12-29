@@ -59,7 +59,7 @@
 ---
 
 ### 💻 Featured Projects
-- **Happy Wings Endeavor Airways** — Airline management and passenger booking app (`Laravel`, `MySQL`, `JavaScript`, `AI`).
+- **Happy Wings Endeavor Airways** — Airline management and passenger booking website (`Laravel`, `MySQL`, `JavaScript`, `AI`).
 - **Student Assistant AI** — AI-powered student assistant chatbot (`Laravel`, `MySQL`, `JavaScript`, `Gemini AI`).
 - **Simple ERP** — Business operations management dashboard (`Laravel`, `MySQL`, `JavaScript`).
 - **Interview Preparation Guide** — Learning platform for HTML, CSS, and Laravel interviews (`HTML`, `CSS`, `Laravel`).
